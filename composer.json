@@ -1,0 +1,17 @@
+{
+  "name": "udir-moodle/atto_multilang2",
+  "description": "Multi-Language Content — Composer/Packagist mirror of the Moodle plugin atto_multilang2, auto-updated from the Moodle plugins directory.",
+  "type": "moodle-atto",
+  "license": "GPL-3.0-or-later",
+  "homepage": "https://moodle.org/plugins/atto_multilang2",
+  "require": {
+    "composer/installers": "~1.0 || ~2.0",
+    "moodle/moodle": "3.9.* || 3.10.* || 3.11.* || 4.0.* || 4.1.* || 4.2.* || 4.3.* || 4.4.* || 4.5.*"
+  },
+  "extra": {
+    "installer-name": "multilang2",
+    "moodle-composer": {
+      "component": "atto_multilang2"
+    }
+  }
+}
